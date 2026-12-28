@@ -4,9 +4,6 @@
 //Question 4- Abstraction
 declare(strict_types=1);
 
-namespace q4;
-use Exportable;
-
 require_once __DIR__ . '/Exportable.php';
 require_once __DIR__ . '/Timestampable.php';
 
@@ -19,7 +16,6 @@ abstract class ReportExporter implements Exportable
     }
 
     abstract protected function formatHeader(array $columns): string;
-
     abstract protected function formatRow(array $row): string;
 
     protected function formatFooter(int $count): string
